@@ -9,8 +9,8 @@ Latest release: https://github.com/ahua191413/Sagewell/releases/latest
 
 | Platform | File | Version | Size | SHA256 |
 |---|---|---|---|---|
-| Windows (x64, NSIS installer) | `Sagewell-Setup-1.18.5.exe` | 1.18.5 | 121.9 MB | `0ea1362a78ea1a918328c6b20e85a1b57a35b39bf0713d30599c312aa26f7dd8` |
-| Android (fdroid debug build) | `Sagewell-1.33.9-fdroid-debug.apk` | 1.33.9 | 210.6 MB | `edb33ecb264bf5fe60492f9ef585bad6bd87011c30124096eb5f68379f92c331` |
+| Windows (x64, NSIS installer) | `Sagewell-Setup-1.18.5.exe` | 1.18.5 | 121.9 MB | `a9e4abc7cabe8385d5c3c9fbb6d19cee53a10f6405fd5a0d7a260290b2be7a13` |
+| Android (fdroid debug build) | `Sagewell-1.33.9-fdroid-debug.apk` | 1.33.9 | 210.6 MB | `7106e7de94ce5cf87dcdbfc3a36aeba4bc253d61d633d7dd9b6c878a71804ac7` |
 
 Direct links:
 
