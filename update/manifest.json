@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "repository": "ahua191413/Sagewell",
+  "releaseTag": "v1.0.0",
+  "updatedAt": "2026-12-08T07:02:55Z",
+  "windows": {
+    "version": "1.18.5",
+    "downloadUrl": "https://github.com/ahua191413/Sagewell/releases/download/v1.0.0/Sagewell-Setup-1.18.5.exe",
+    "sha256": "17653e090115866e94ad104f5cec1afff4c72d6e47c0226be5e3f6b74b8c9d15",
+    "size": 127773786
+  },
+  "android": {
+    "version": "1.33.9",
+    "versionCode": 457,
+    "downloadUrl": "https://github.com/ahua191413/Sagewell/releases/download/v1.0.0/Sagewell-1.33.9-fdroid-debug.apk",
+    "sha256": "5f816d2bf63949e8d79b6014b4dd8c497a3ce6bed64525c5823d97e4e7baea81",
+    "size": 220764181
+  },
+  "releaseNotes": "Sagewell for Windows and Android."
+}
