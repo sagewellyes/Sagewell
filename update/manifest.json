@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "repository": "sagewellyes/Sagewell",
   "releaseTag": "v1.0.1",
-  "updatedAt": "2026-12-08T12:47:25Z",
+  "updatedAt": "2026-12-08T14:55:26Z",
   "windows": {
     "version": "1.18.6",
     "downloadUrl": "https://github.com/sagewellyes/Sagewell/releases/download/v1.0.1/Sagewell-Setup-1.18.6.exe",
-    "sha256": "02d7bb9d67d379f06e31ff080a23fac5a18dafb53473548c4b5fbdbfd5fbd34f",
-    "size": 127790389
+    "sha256": "b2e72cee22d06d1b1254cd2c3a8dc21b244dead6b68b648fe11a2c6efb35a9b1",
+    "size": 127790450
   },
   "android": {
     "version": "1.34.0",
     "versionCode": 458,
     "downloadUrl": "https://github.com/sagewellyes/Sagewell/releases/download/v1.0.1/Sagewell-1.34.0-fdroid-debug.apk",
-    "sha256": "56f578d446bebe06323dfd439308d03f44435988cac6121008d5edc46358a194",
+    "sha256": "24a0040b12a88777dfc7a73d5812ba5adfb4f13c7b8e658054f1a7ccce1b8101",
     "size": 220978184
   },
   "releaseNotes": "Sagewell for Windows and Android."
