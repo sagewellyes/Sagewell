@@ -5,7 +5,7 @@ It publishes ready-to-install packages; the application source code is not hoste
 
 ## Downloads
 
-Latest release: https://github.com/ahua191413/Sagewell/releases/latest
+Latest release: https://github.com/sagewellyes/Sagewell/releases/latest
 
 | Platform | File | Version | Size | SHA256 |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ Latest release: https://github.com/ahua191413/Sagewell/releases/latest
 
 Direct links:
 
-- Windows: https://github.com/ahua191413/Sagewell/releases/download/v1.0.0/Sagewell-Setup-1.18.5.exe
-- Android: https://github.com/ahua191413/Sagewell/releases/download/v1.0.0/Sagewell-1.33.9-fdroid-debug.apk
+- Windows: https://github.com/sagewellyes/Sagewell/releases/download/v1.0.0/Sagewell-Setup-1.18.5.exe
+- Android: https://github.com/sagewellyes/Sagewell/releases/download/v1.0.0/Sagewell-1.33.9-fdroid-debug.apk
 
 ## Highlights
 
